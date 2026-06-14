@@ -1,0 +1,25 @@
+<svg width="680" height="680" viewBox="0 0 680 680" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ilustracao-title ilustracao-desc">
+  <title id="ilustracao-title">Ilustração geométrica abstrata</title>
+  <desc id="ilustracao-desc">Composição de formas geométricas sobrepostas em tons de bege, marrom e terracota, simbolizando estrutura, conexão e organização de processos de RH</desc>
+
+  <rect x="120" y="120" width="280" height="280" rx="32" fill="#f0ece6" transform="rotate(8 260 260)"/>
+
+  <circle cx="480" cy="200" r="140" fill="#e8dfd4" opacity="0.7"/>
+
+  <rect x="220" y="280" width="240" height="240" rx="28" fill="none" stroke="#ddd8d2" stroke-width="2" transform="rotate(-6 340 400)"/>
+
+  <circle cx="260" cy="420" r="90" fill="#6b5c4f"/>
+
+  <rect x="380" y="380" width="160" height="160" rx="24" fill="#7a6e63" opacity="0.9" transform="rotate(12 460 460)"/>
+
+  <circle cx="500" cy="540" r="50" fill="#e8dfd4"/>
+
+  <line x1="260" y1="420" x2="460" y2="460" stroke="#ddd8d2" stroke-width="2"/>
+  <line x1="460" y1="460" x2="500" y2="540" stroke="#ddd8d2" stroke-width="2"/>
+
+  <circle cx="340" cy="160" r="6" fill="#8a8078"/>
+  <circle cx="540" cy="320" r="6" fill="#8a8078"/>
+  <circle cx="180" cy="540" r="6" fill="#8a8078"/>
+
+  <rect x="80" y="440" width="100" height="100" rx="20" fill="none" stroke="#6b5c4f" stroke-width="2" opacity="0.4"/>
+</svg>
